@@ -1,0 +1,5 @@
+O MySQL database é um banco de dados SQL e é utilizado na plataforma para armazenar as alterações que ocorrem nos dados das entidades do Orion. Para que tal armazenamento ocorra é necessário ter o Cygnus na plataforma para enviar os dados do Orion Context Broker para serem armazenados no MySQL. 
+
+Não é necessário realizar nenhuma configuração no MySQL diretamente, a configuração é feita no arquivo `docker-compose` localizado na pasta [plataform](/platform). É importante notar que o usuário padrão é o `root` com senha `123`. Para acessar o banco SQL através da linha de comando utilize o seguinte comando `docker exec -it  db-mysql mysql -h mysql-db -P 3306  -u root -p123`.
+
+Para aprender como fazer requisições no banco SQL você pode acessar os [tutoriais da W3 Schools](https://www.w3schools.com/sql/). Para algumas requisições é possivel conferir o arquivo `query.txt` localizado na pasta [platform](/platform). 
