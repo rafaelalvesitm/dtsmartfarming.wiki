@@ -1,1 +1,2 @@
-Contato e-mail ralves@fei.edu.br ou rgomesal@hotmail.com
+Contato e-mail ralves@fei.edu.br ou rgomesal@hotmail.com.
+Verifique o meu [curriculo lattes](http://lattes.cnpq.br/6950937359307635) ou então o meu perfil no [Google Schoolar](https://scholar.google.com.br/citations?user=swKME70AAAAJ&hl=pt-BR)
