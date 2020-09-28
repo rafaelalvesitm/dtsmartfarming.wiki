@@ -1,1 +1,1 @@
-Caso queira entrar em contato utilize o e-mail ralves@fei.edu.br ou rgomesal@hotmail.com
+Contato e-mail ralves@fei.edu.br ou rgomesal@hotmail.com
