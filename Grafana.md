@@ -20,4 +20,7 @@ Nesta linha é possível observar a recomendação de irrigação para o dia pre
 
 ## Weather
 
-![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores.png)
+![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores3.png)
+![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores4.png)
+![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores5.png)
+![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores6.png)
