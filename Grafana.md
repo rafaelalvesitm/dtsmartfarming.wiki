@@ -12,13 +12,19 @@ Nesta linha é possível observar a recomendação de irrigação para o dia pre
 
 ## Soil probe
 
+O painel da sonda de solo mostra os dados de temperatura do solo, temperatura ar, umidade do solo em 2 níveis e umidade do ar. A imagem abaixo mostra um exemplo dos dados mostrados pelo painel. 
+
 ![Painel da sonda de solo](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores2.png)
 
 ## Irrigation System
 
+O painel irrigation system contém a situação das variáveis do servidor OPC UA, caso aconteça alguma alteração em qualquer variável do servidor, seja através de um sistema de irrigação real seja através da simulação no Plant Simulation, tal alteração aparecerá neste painel. A figura a seguir mostra um exemplo de como tais parâmetros são apresentados no painel. 
+
 ![Painel de sistema de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/irrigationsystem.png)
 
 ## Weather
+
+O painel Weather mostra os parâmetros climáticos para as APIS Weather Wunderground e Open Weather. A figuras a seguir indica como os dados são apresentados neste painel. Destaca-se que o gráfico mostra o desenvolvimento do clima medido ao longo do tempo enquanto as tabelas indicam os dados de previsão de clima para os próximos dias. 
 
 ![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores3.png)
 ![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores4.png)
