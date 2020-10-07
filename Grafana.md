@@ -12,6 +12,12 @@ Nesta linha é possível observar a recomendação de irrigação para o dia pre
 
 ## Soil probe
 
+![Painel da sonda de solo](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores2.png)
+
 ## Irrigation System
 
+![Painel de sistema de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/irrigationsystem.png)
+
 ## Weather
+
+![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores.png)
