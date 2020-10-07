@@ -13,3 +13,5 @@
     8. [Data Model](https://github.com/rafaelalvesitm/dtsmartfarming/wiki/Data-Model)
     9. [Probe](https://github.com/rafaelalvesitm/dtsmartfarming/wiki/Probe)
     10. [Weather Handler](https://github.com/rafaelalvesitm/dtsmartfarming/wiki/Weather-Handler)
+    11. [Irrigation Recommendation](https://github.com/rafaelalvesitm/dtsmartfarming/wiki/Irrigation-Recommendation)
+
