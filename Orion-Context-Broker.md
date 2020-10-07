@@ -54,7 +54,7 @@ O Orion Context Broker permite que relações entre as suas entidades sejam cria
     "type": "Integer"
   },
   "refBuilding": {
-    "value": "building1",
+    "value": "Building1",
     "type": "Relationship"
   }
 }
