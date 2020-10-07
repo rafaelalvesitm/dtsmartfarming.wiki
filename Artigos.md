@@ -11,3 +11,7 @@ Aqui você encontra artigos sobre o desenvolvimento deste trabalho, artigos sobr
 - WOLFERT, S., GE, L., VERDOUW, C., et al. "Big Data in Smart Farming – A review", Agricultural Systems, v. 153, p. 69–80, 2017. DOI: 10.1016/j.agsy.2017.01.023. Disponível em: http://dx.doi.org/10.1016/j.agsy.2017.01.023.
 
 - VERDOUW, C. "Internet of Things in agriculture.", CAB Reviews: Perspectives in Agriculture, Veterinary Science, Nutrition and Natural Resources, v. 11, n. 035, 2016. Disponível em: http://www.cabi.org/cabreviews/review/20163379897.
+
+- FAROOQ, H., REHMAN, H. U. R., JAVED, A., et al. "A Review on Smart IoT Based Farming", Annals of Emerging Technologies in Computing, v. 4, n. 3, p. 17–28, 1 jul. 2020. DOI: 10.33166/AETiC.2020.03.003. Disponível em: http://aetic.theiaer.org/archive/v4/v4n3/p3.html.
+
+NAVARRO, E., COSTA, N., PEREIRA, A. "A Systematic Review of IoT Solutions for Smart Farming", Sensors, v. 20, n. 15, p. 4231, 29 jul. 2020. DOI: 10.3390/s20154231. Disponível em: https://digital-library.theiet.org/content/journals/10.1049/et.2012.0601.
