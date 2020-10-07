@@ -14,4 +14,4 @@ Aqui você encontra artigos sobre o desenvolvimento deste trabalho, artigos sobr
 
 - FAROOQ, H., REHMAN, H. U. R., JAVED, A., et al. "A Review on Smart IoT Based Farming", Annals of Emerging Technologies in Computing, v. 4, n. 3, p. 17–28, 1 jul. 2020. DOI: 10.33166/AETiC.2020.03.003. Disponível em: http://aetic.theiaer.org/archive/v4/v4n3/p3.html.
 
-NAVARRO, E., COSTA, N., PEREIRA, A. "A Systematic Review of IoT Solutions for Smart Farming", Sensors, v. 20, n. 15, p. 4231, 29 jul. 2020. DOI: 10.3390/s20154231. Disponível em: https://digital-library.theiet.org/content/journals/10.1049/et.2012.0601.
+- NAVARRO, E., COSTA, N., PEREIRA, A. "A Systematic Review of IoT Solutions for Smart Farming", Sensors, v. 20, n. 15, p. 4231, 29 jul. 2020. DOI: 10.3390/s20154231. Disponível em: https://digital-library.theiet.org/content/journals/10.1049/et.2012.0601.
