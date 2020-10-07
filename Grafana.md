@@ -8,7 +8,7 @@ O painel desenvolvido contém 4 linhas sendo elas: Irrigation recommendation, so
 
 Nesta linha é possível observar a recomendação de irrigação para o dia presente e também a recomendação de irrigação para o dia seguinte. Ambos os dados são disponíveis para a a área de controle e a área fuzzy. A imagem a seguir mostra um exemplo de como essa informação é vista na plataforma. 
 
-![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/tree/master/pictures/Valores.png)
+![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/Valores.png)
 
 ## Soil probe
 
