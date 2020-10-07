@@ -39,3 +39,6 @@ As entidades criadas são as seguintes:
 
 # Relações entre entidades
 
+O Orion Context Broker permite que relações entre as suas entidades sejam criadas como descrito [aqui](https://fiware-tutorials.readthedocs.io/en/latest/entity-relationships/index.html). A relação de entidades utilizadas neste projeto poder se vista na figura abaixo:
+
+![Relação entre as entidades](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/datamodel.png) 
