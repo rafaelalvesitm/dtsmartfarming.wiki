@@ -1,13 +1,17 @@
-Grafana é uma aplicação web de análise de código aberto multiplataforma e visualização interativa da web. Ele fornece tabelas, gráficos e alertas para a Web quando conectado a fontes de dados suportadas como o MySQL desta simulação. Com o Grafana é possivel criar painéis interativos para visualizar os dados obtidos pela plataforma. Tais painéis são configurados no próprio componente acessando, via browser, o link `localhost:3000` caso esta simulação esteja sendo criada em ambeinte local de desenvolvimento. 
+Grafana é uma aplicação web de análise de código aberto multiplatform e visualização interativa da web. Ele fornece tabelas, gráficos e alertas para a Web quando conectado a fontes de dados suportadas como o MySQL desta simulação. Com o Grafana é possível criar painéis interativos para visualizar os dados obtidos pela plataforma. Tais painéis são configurados no próprio componente acessando, via browser, o link `localhost:3000` caso esta simulação esteja sendo criada em ambiente local de desenvolvimento. 
 
-Inicialmente o Grafana irá pedir um login e senha sendo eles `admin` e `admin`. Logo após será necessário alterar a senha que fica a critério do usuário. O próximo passo é fazer o cadastro do banco de dados como mostra as figuras a seguir:
+Após acessar a Dashboard e possível, no menu superior direito da Dashboard, configurar o painel para mostrar os dados relativos a um determinado período bem como alterar a taxa de atualização do painel. Também é possível altear o painel de acoredo com as necessidades dos usuários, contudo uma que o arquivo [Fei Panel](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/platform/FEI%20Panel.json) foi exportando para o Grafana uma série de gra'ficos e medidores já estão configurados. 
 
-![Selecione Data Sourcer para conectar um banco de dados ao Grafana ](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/grafana.png)
+O painel desenvolvido contém 4 linhas sendo elas: Irrigation recommendation, soil probe, irrigation system e weather. 
 
-![Configure os parametros de acordo com o banco de dados](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/grafana2.png)
+## Irrigation recommendation
 
-Após estes passos é possivel criar o painél interativo de acordo com as necessidades ou então utilizar o painel previamente condificado, para isso click em `import` como indicado na figura abixo e depois em `Upload JSON File` e adicione o arquivo `panel.json` disponível na pasta [/platform](/platform). 
+Nesta linha é possível observar a recomendação de irrigação para o dia presente e também a recomendação de irrigação para o dia seguinte. Ambos os dados são disponíveis para a a área de controle e a área fuzzy. A imagem a seguir mostra um exemplo de como essa informação é vista na plataforma. 
 
-![Importe o arquivo panel.json para o grafana](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/grafana3.png)
+![Painel de recomendação de irrigação](https://github.com/rafaelalvesitm/dtsmartfarming/tree/master/pictures/valores.png)
 
-Após acessar a Dashboard e possivel, no menu superior direito da Dashboard, configurar o painel para mostrar os dados relativos a um determinado periodo bem como alterar a taxa de atualização do painel. 
+## Soil probe
+
+## Irrigation System
+
+## Weather
