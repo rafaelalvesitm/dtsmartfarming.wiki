@@ -14,4 +14,5 @@
     9. [Probe](https://github.com/rafaelalvesitm/dtsmartfarming/wiki/Probe)
     10. [Weather Handler](https://github.com/rafaelalvesitm/dtsmartfarming/wiki/Weather-Handler)
     11. [Irrigation Recommendation](https://github.com/rafaelalvesitm/dtsmartfarming/wiki/Irrigation-Recommendation)
+    12. [Servidor OPC UA](https://github.com/rafaelalvesitm/dtsmartfarming/wiki/Irrigation-Recommendation)
 
