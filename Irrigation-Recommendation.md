@@ -4,7 +4,7 @@ Destaca-se que o componente recupera dados tanto do [Orion Context Broker](https
 
 O componente Irrigation Recommendation é composto por 4 funções, sendo elas: daily info, evapotranspiration, FAO recommendation e fuzzy recommendation. As figuras a seguir indicam o comportamento de cada função respectivamente. 
 
-## Daily Info
+### Daily Info
 ![Daily Info](https://github.com/rafaelalvesitm/dtsmartfarming/blob/master/pictures/ir1.png)
 
 ## Evapotranspiration
